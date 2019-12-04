@@ -2,4 +2,4 @@
 
 * Make a video
 * Update the sample set
-* Make it easier to map controls to controls (and not just macro controls!)
+* Make it easier to map control pad controls to all Ableton Live controls (and not just macro controls!)
